@@ -1,0 +1,5 @@
+crewai>=1.9.3
+crewai-tools>=1.9.3
+faiss-cpu>=1.13.2
+langchain-openai>=0.3.23
+streamlit>=1.54.0

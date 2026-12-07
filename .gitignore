@@ -1,0 +1,42 @@
+# secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*token*
+*secret*
+*credential*
+client_secret*
+oauth*
+*.sqlite
+*.db
+# media and data (never publish owner media or records)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.xlsx
+*.csv
+*.xml
+*.otio
+*.tar
+*.tar.gz
+*.zip
+records/
+finance/
+__pycache__/
+.DS_Store
+
+# local runtime state
+boardroom_memory.json
+session_history.json
+boardroom_log.txt
+
+!.env.example
