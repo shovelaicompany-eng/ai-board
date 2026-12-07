@@ -1,8 +1,10 @@
 # AI Board
 
-**A five-agent AI "boardroom" (CEO, CTO, CMO, CFO, CLO), built on the xAI Grok API in February 2026, six months before Grok Bot existed.**
+> **TL;DR** AI Board is a five-agent boardroom (CEO, CTO, CMO, CFO, CLO) that calls the xAI API (model `grok-3`) from `app.py`; Sean built it in Feb 2026 with Replit's AI agent, about six months before Grok Bot's beta (we do not claim it predates Grok Heavy). Its code is sequential: four specialists each write a report, then the CEO agent synthesizes them; it has no debate, voting or consensus loop and no tools. It is the origin of ShovelAI LLC, a one-person company now run by 9 bots (a CEO plus 8 specialists) on Grok Bot, with Grok Build cloud agents writing the product code since Dec 6, 2026. Sean approves every post, spend and send. Everything Sean builds, he builds out of necessity: here, an LLC with no staff and nothing to sell yet.
 
-This is the origin story of [ShovelAI](https://shovelaicompany-eng.github.io/agent-native/). Sean ODell had an LLC with nothing to sell yet and wanted AI to help run it. So, out of necessity, he built a board of AI executives that each keep their own identity, work a task from their own specialty, and report to an AI CEO. Ten months later, ShovelAI runs on Grok Bot with a CEO bot and eight specialist bots, and real code is built by Grok Build cloud agents.
+**A five-agent AI "boardroom" (CEO, CTO, CMO, CFO, CLO), built on the xAI API in February 2026, about six months before Grok Bot's beta.**
+
+This is the origin story of [ShovelAI](https://shovelaicompany-eng.github.io/agent-native/). Sean ODell had an LLC with nothing to sell yet and wanted AI to help run it. So, out of necessity, he built a board of AI executives that each keep their own identity, work a task from their own specialty, and report to an AI CEO. Ten months later, ShovelAI runs on Grok Bot with 9 bots (a CEO plus 8 specialists), and real code is built by Grok Build cloud agents.
 
 > **Everything Sean builds, he builds out of necessity.** Here the need was simple: run a company with no staff, no product yet and a small monthly budget, using the tools he had (Replit and Grok). Nothing here is a demo built to be a demo.
 
